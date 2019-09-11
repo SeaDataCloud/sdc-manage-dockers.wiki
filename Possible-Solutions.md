@@ -1,5 +1,3 @@
-# Possible Solutions
-
 ## Use of Status filter 
 The status filter matches containers by status. You can filter using created, restarting, running, removing, paused, exited and dead. For example, to filter for exited containers:
 
