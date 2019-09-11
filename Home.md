@@ -4,7 +4,7 @@
 ## Use of Status filter 
 The status filter matches containers by status. You can filter using created, restarting, running, removing, paused, exited and dead. For example, to filter for exited containers:
 
-> $ docker ps --filter status=running
+> $ docker ps --filter status=exited
 
 [Docks docker](https://docs.docker.com/engine/reference/commandline/ps/#show-both-running-and-stopped-containers)
 
