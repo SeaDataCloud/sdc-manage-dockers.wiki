@@ -1,7 +1,7 @@
 # Clean up dockers 
 
-1) [The problem](/The-Problem:-Idleness---closing-containers)
-[The problem](/The-Problem:-Idleness---closing-containers)
+1) [The problem](/SeaDataCloud/sdc-manage-dockers/wiki/The-Problem:-Idleness---closing-containers)
+
 
 
 ## Use of Status filter 
